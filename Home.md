@@ -24,6 +24,11 @@ for several cluster managers:
 ***
 http://spark.apache.org/docs/latest/running-on-mesos.html  
 ### Running a Spark job on Mesos
+
+**Apache ZooKeeper** is essentially a centralized service for distributed systems to a hierarchical key-value store, which is used to provide a distributed configuration service, synchronization service, and naming registry for large distributed systems.
+
+**Apache Mesos** is an open-source project to manage computer clusters.  
+
 1. The **SparkContext** connects to **ZooKeeper** to determine the leading **Mesos** master.
 1. The **SparkContext** registers with the leading **Mesos** master as a new framework.
 1. The **SparkContext** receives resource offers from the leading **Mesos** master, with
