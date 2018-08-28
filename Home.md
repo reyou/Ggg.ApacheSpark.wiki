@@ -22,6 +22,7 @@ for several cluster managers:
 ![](https://res.cloudinary.com/foodception/image/upload/v1535478788/Ggg.Github/Ggg.ApacheSpark/Components_and_architecture_for_a_standalone_Spark_cluster.png)
 
 ***
+http://spark.apache.org/docs/latest/running-on-mesos.html  
 ### Running a Spark job on Mesos
 1. The **SparkContext** connects to **ZooKeeper** to determine the leading **Mesos** master.
 1. The **SparkContext** registers with the leading **Mesos** master as a new framework.
